@@ -17,11 +17,11 @@
                 "id": 21872392,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T14:12:01Z",
+                "last_commit": "2026-11-27T18:41:27Z",
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74924,
+                "stars": 74927,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -42,7 +42,7 @@
                 "open_issues": 93,
                 "owner": "floodsung",
                 "repo": "Deep-Learning-Papers-Reading-Roadmap",
-                "stars": 39610,
+                "stars": 39608,
                 "topics": [
                   "deep-learning"
                 ]
@@ -72,7 +72,7 @@
                 "open_issues": 54,
                 "owner": "kiloreux",
                 "repo": "awesome-robotics",
-                "stars": 7329,
+                "stars": 7331,
                 "topics": [
                   "robotics"
                 ]
@@ -102,7 +102,7 @@
                 "open_issues": 97,
                 "owner": "jbhuang0604",
                 "repo": "awesome-computer-vision",
-                "stars": 23672,
+                "stars": 23671,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -123,7 +123,7 @@
                 "open_issues": 47,
                 "owner": "kjw0612",
                 "repo": "awesome-deep-vision",
-                "stars": 11197,
+                "stars": 11196,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -173,7 +173,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-08-06T02:06:21Z",
-            "open_issues": 35,
+            "open_issues": 36,
             "owner": "nutonomy",
             "repo": "nuscenes-devkit",
             "stars": 2822,
@@ -226,7 +226,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5502,
+                "stars": 5503,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -254,7 +254,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5502,
+                "stars": 5503,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -809,7 +809,7 @@
                 "open_issues": 1050,
                 "owner": "ApolloAuto",
                 "repo": "apollo",
-                "stars": 26919,
+                "stars": 26917,
                 "topics": [
                   "apollo",
                   "autonomous-driving",
@@ -871,11 +871,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T12:19:10Z",
-                "open_issues": 989,
+                "last_commit": "2026-11-28T11:49:45Z",
+                "open_issues": 976,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14719,
+                "stars": 14721,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1018,11 +1018,11 @@
                 "id": 74627617,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T09:07:07Z",
-                "open_issues": 153,
+                "last_commit": "2026-11-28T10:06:39Z",
+                "open_issues": 160,
                 "owner": "commaai",
                 "repo": "openpilot",
-                "stars": 64240,
+                "stars": 64256,
                 "topics": [
                   "advanced-driver-assistance-systems",
                   "driver-assistance-systems",
@@ -1047,7 +1047,7 @@
                 "open_issues": 75,
                 "owner": "autowarefoundation",
                 "repo": "autoware",
-                "stars": 12282,
+                "stars": 12285,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-vehicles",
@@ -1266,7 +1266,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T12:54:48.315Z",
+    "last_updated": "2026-11-28T12:06:33.479Z",
     "original_repository_info": {
       "archived": false,
       "description": "无人驾驶的资源列表中文版",
