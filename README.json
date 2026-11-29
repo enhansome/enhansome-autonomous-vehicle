@@ -21,7 +21,7 @@
                 "open_issues": 41,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74927,
+                "stars": 74936,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -42,7 +42,7 @@
                 "open_issues": 93,
                 "owner": "floodsung",
                 "repo": "Deep-Learning-Papers-Reading-Roadmap",
-                "stars": 39608,
+                "stars": 39606,
                 "topics": [
                   "deep-learning"
                 ]
@@ -72,7 +72,7 @@
                 "open_issues": 54,
                 "owner": "kiloreux",
                 "repo": "awesome-robotics",
-                "stars": 7331,
+                "stars": 7334,
                 "topics": [
                   "robotics"
                 ]
@@ -155,7 +155,7 @@
             "open_issues": 1,
             "owner": "udacity",
             "repo": "self-driving-car",
-            "stars": 6315,
+            "stars": 6314,
             "topics": []
           },
           "first_seen": "2026-08-28T15:33:30.949Z"
@@ -226,7 +226,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5503,
+                "stars": 5504,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -254,7 +254,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5503,
+                "stars": 5504,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -476,27 +476,6 @@
             },
             {
               "node_type": "item",
-              "title": "ycszen/TorchSeg",
-              "description": "Cityscapes：#2，Real-time（）;#8 ()、CamVid：#2，Mean IoU 68.7%;ECCV 2018研究机构 : 多谱信息处理技术国家级重点实验室、华中科技大学自动化学院、北大、旷视论文 : BiSeNet: Bilateral Segmentation Network for Real-time Semantic Segmentation",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Fast, modular reference implementation and easy training of Semantic Segmentation algorithms in PyTorch.",
-                "homepage": null,
-                "id": 165027131,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2020-03-11T09:55:12Z",
-                "open_issues": 41,
-                "owner": "yu-changqian",
-                "repo": "TorchSeg",
-                "stars": 1408,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T15:33:30.949Z"
-            },
-            {
-              "node_type": "item",
               "title": "bermanmaxim/LovaszSoftmax",
               "description": "Cityscapes:#1 for 、#16 for Mean IoU(63.06%),研究机构 : 鲁汶大学论文 : The Lovász-Softmax loss: A tractable surrogate for the optimization of the intersection-over-union measure in neural networks,",
               "children": [],
@@ -518,6 +497,27 @@
                   "neural-networks",
                   "pytorch"
                 ]
+              },
+              "first_seen": "2026-08-28T15:33:30.949Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ycszen/TorchSeg",
+              "description": "Cityscapes：#2，Real-time（）;#8 ()、CamVid：#2，Mean IoU 68.7%;ECCV 2018研究机构 : 多谱信息处理技术国家级重点实验室、华中科技大学自动化学院、北大、旷视论文 : BiSeNet: Bilateral Segmentation Network for Real-time Semantic Segmentation",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Fast, modular reference implementation and easy training of Semantic Segmentation algorithms in PyTorch.",
+                "homepage": null,
+                "id": 165027131,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2020-03-11T09:55:12Z",
+                "open_issues": 41,
+                "owner": "yu-changqian",
+                "repo": "TorchSeg",
+                "stars": 1407,
+                "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
             },
@@ -809,7 +809,7 @@
                 "open_issues": 1050,
                 "owner": "ApolloAuto",
                 "repo": "apollo",
-                "stars": 26917,
+                "stars": 26918,
                 "topics": [
                   "apollo",
                   "autonomous-driving",
@@ -871,11 +871,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:49:45Z",
-                "open_issues": 976,
+                "last_commit": "2026-11-29T10:19:07Z",
+                "open_issues": 979,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14721,
+                "stars": 14726,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -914,7 +914,7 @@
                 "open_issues": 1,
                 "owner": "udacity",
                 "repo": "self-driving-car",
-                "stars": 6315,
+                "stars": 6314,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -935,7 +935,7 @@
                 "open_issues": 628,
                 "owner": "lgsvl",
                 "repo": "simulator",
-                "stars": 2464,
+                "stars": 2465,
                 "topics": [
                   "3d",
                   "airsim",
@@ -1018,11 +1018,11 @@
                 "id": 74627617,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:06:39Z",
-                "open_issues": 160,
+                "last_commit": "2026-11-29T10:05:24Z",
+                "open_issues": 161,
                 "owner": "commaai",
                 "repo": "openpilot",
-                "stars": 64256,
+                "stars": 64259,
                 "topics": [
                   "advanced-driver-assistance-systems",
                   "driver-assistance-systems",
@@ -1047,7 +1047,7 @@
                 "open_issues": 75,
                 "owner": "autowarefoundation",
                 "repo": "autoware",
-                "stars": 12285,
+                "stars": 12287,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-vehicles",
@@ -1225,7 +1225,7 @@
             "open_issues": 13,
             "owner": "kevinhughes27",
             "repo": "TensorKart",
-            "stars": 1575,
+            "stars": 1574,
             "topics": [
               "machine-learning",
               "tensorflow"
@@ -1266,7 +1266,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:06:33.479Z",
+    "last_updated": "2026-11-29T12:20:02.437Z",
     "original_repository_info": {
       "archived": false,
       "description": "无人驾驶的资源列表中文版",
