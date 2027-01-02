@@ -17,11 +17,11 @@
                 "id": 21872392,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T14:46:58Z",
-                "open_issues": 43,
+                "last_commit": "2026-12-29T19:05:25Z",
+                "open_issues": 26,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74954,
+                "stars": 75063,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -42,7 +42,7 @@
                 "open_issues": 93,
                 "owner": "floodsung",
                 "repo": "Deep-Learning-Papers-Reading-Roadmap",
-                "stars": 39606,
+                "stars": 39594,
                 "topics": [
                   "deep-learning"
                 ]
@@ -69,10 +69,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2024-09-22T20:24:10Z",
-                "open_issues": 54,
+                "open_issues": 65,
                 "owner": "kiloreux",
                 "repo": "awesome-robotics",
-                "stars": 7339,
+                "stars": 7458,
                 "topics": [
                   "robotics"
                 ]
@@ -99,10 +99,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2024-05-17T14:24:27Z",
-                "open_issues": 97,
+                "open_issues": 100,
                 "owner": "jbhuang0604",
                 "repo": "awesome-computer-vision",
-                "stars": 23675,
+                "stars": 23689,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -120,10 +120,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2023-08-15T10:52:15Z",
-                "open_issues": 47,
+                "open_issues": 48,
                 "owner": "kjw0612",
                 "repo": "awesome-deep-vision",
-                "stars": 11199,
+                "stars": 11194,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -155,7 +155,7 @@
             "open_issues": 1,
             "owner": "udacity",
             "repo": "self-driving-car",
-            "stars": 6314,
+            "stars": 6311,
             "topics": []
           },
           "first_seen": "2026-08-28T15:33:30.949Z"
@@ -173,10 +173,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-08-06T02:06:21Z",
-            "open_issues": 36,
+            "open_issues": 40,
             "owner": "nutonomy",
             "repo": "nuscenes-devkit",
-            "stars": 2823,
+            "stars": 2837,
             "topics": []
           },
           "first_seen": "2026-08-28T15:33:30.949Z"
@@ -226,7 +226,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5505,
+                "stars": 5511,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -254,7 +254,7 @@
                 "open_issues": 186,
                 "owner": "charlesq34",
                 "repo": "pointnet",
-                "stars": 5505,
+                "stars": 5511,
                 "topics": [
                   "classification",
                   "geometry-processing",
@@ -282,7 +282,7 @@
                 "open_issues": 44,
                 "owner": "tusen-ai",
                 "repo": "simpledet",
-                "stars": 3088,
+                "stars": 3084,
                 "topics": [
                   "instance-segmentation",
                   "mxnet",
@@ -307,7 +307,7 @@
                 "open_issues": 144,
                 "owner": "sshaoshuai",
                 "repo": "PointRCNN",
-                "stars": 1820,
+                "stars": 1818,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -328,7 +328,7 @@
                 "open_issues": 300,
                 "owner": "traveller59",
                 "repo": "second.pytorch",
-                "stars": 1777,
+                "stars": 1775,
                 "topics": [
                   "kitti",
                   "nuscenes",
@@ -378,7 +378,7 @@
                 "open_issues": 83,
                 "owner": "BichenWuUCB",
                 "repo": "squeezeDet",
-                "stars": 742,
+                "stars": 743,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -420,7 +420,7 @@
                 "open_issues": 25,
                 "owner": "AI-liu",
                 "repo": "Complex-YOLO",
-                "stars": 452,
+                "stars": 451,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -465,11 +465,11 @@
                 "id": 51117837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:50:15Z",
-                "open_issues": 1272,
+                "last_commit": "2026-12-22T05:56:54Z",
+                "open_issues": 1273,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77629,
+                "stars": 77615,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -516,7 +516,7 @@
                 "open_issues": 41,
                 "owner": "yu-changqian",
                 "repo": "TorchSeg",
-                "stars": 1407,
+                "stars": 1404,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -610,7 +610,7 @@
                 "open_issues": 12,
                 "owner": "xiaoyufenfei",
                 "repo": "LEDNet",
-                "stars": 524,
+                "stars": 523,
                 "topics": [
                   "cityscape-dataset",
                   "computer-vision",
@@ -694,7 +694,7 @@
                 "open_issues": 293,
                 "owner": "HKUST-Aerial-Robotics",
                 "repo": "VINS-Mono",
-                "stars": 6092,
+                "stars": 6105,
                 "topics": [
                   "state-estimation",
                   "vins",
@@ -726,7 +726,7 @@
                 "open_issues": 5,
                 "owner": "marsauto",
                 "repo": "europilot",
-                "stars": 1516,
+                "stars": 1514,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -805,11 +805,11 @@
                 "id": 96246170,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-04-16T12:24:54Z",
-                "open_issues": 1052,
+                "last_commit": "2026-12-25T11:25:32Z",
+                "open_issues": 1054,
                 "owner": "ApolloAuto",
                 "repo": "apollo",
-                "stars": 26927,
+                "stars": 26976,
                 "topics": [
                   "apollo",
                   "autonomous-driving",
@@ -833,10 +833,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-09-15T16:17:06Z",
-                "open_issues": 781,
+                "open_issues": 783,
                 "owner": "microsoft",
                 "repo": "AirSim",
-                "stars": 18656,
+                "stars": 18738,
                 "topics": [
                   "ai",
                   "airsim",
@@ -871,11 +871,11 @@
                 "id": 108102826,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-03T01:33:39Z",
-                "open_issues": 981,
+                "last_commit": "2027-01-02T05:14:30Z",
+                "open_issues": 712,
                 "owner": "carla-simulator",
                 "repo": "carla",
-                "stars": 14751,
+                "stars": 14936,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -914,7 +914,7 @@
                 "open_issues": 1,
                 "owner": "udacity",
                 "repo": "self-driving-car",
-                "stars": 6314,
+                "stars": 6311,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:33:30.949Z"
@@ -935,7 +935,7 @@
                 "open_issues": 628,
                 "owner": "lgsvl",
                 "repo": "simulator",
-                "stars": 2465,
+                "stars": 2469,
                 "topics": [
                   "3d",
                   "airsim",
@@ -1018,11 +1018,11 @@
                 "id": 74627617,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-03T02:46:08Z",
-                "open_issues": 166,
+                "last_commit": "2027-01-02T10:06:11Z",
+                "open_issues": 301,
                 "owner": "commaai",
                 "repo": "openpilot",
-                "stars": 64288,
+                "stars": 67025,
                 "topics": [
                   "advanced-driver-assistance-systems",
                   "driver-assistance-systems",
@@ -1043,11 +1043,11 @@
                 "id": 41331761,
                 "language": "Dockerfile",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T20:31:04Z",
-                "open_issues": 79,
+                "last_commit": "2026-12-28T16:55:45Z",
+                "open_issues": 84,
                 "owner": "autowarefoundation",
                 "repo": "autoware",
-                "stars": 12295,
+                "stars": 12374,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-vehicles",
@@ -1099,7 +1099,7 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2024-07-05T18:03:23Z",
-                "open_issues": 171,
+                "open_issues": 172,
                 "owner": "aurora-opensource",
                 "repo": "xviz",
                 "stars": 1079,
@@ -1167,7 +1167,7 @@
             "open_issues": 6,
             "owner": "janhuenermann",
             "repo": "neurojs",
-            "stars": 4362,
+            "stars": 4360,
             "topics": [
               "deep-learning",
               "javascript",
@@ -1195,7 +1195,7 @@
             "open_issues": 9,
             "owner": "lexfridman",
             "repo": "deeptraffic",
-            "stars": 1796,
+            "stars": 1793,
             "topics": [
               "convnetjs",
               "deep-learning",
@@ -1225,7 +1225,7 @@
             "open_issues": 13,
             "owner": "kevinhughes27",
             "repo": "TensorKart",
-            "stars": 1575,
+            "stars": 1574,
             "topics": [
               "machine-learning",
               "tensorflow"
@@ -1249,7 +1249,7 @@
             "open_issues": 10,
             "owner": "thibo73800",
             "repo": "metacar",
-            "stars": 378,
+            "stars": 377,
             "topics": [
               "autonomous-vehicles",
               "browser",
@@ -1266,7 +1266,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T02:52:11.058Z",
+    "last_updated": "2027-01-02T10:42:59.972Z",
     "original_repository_info": {
       "archived": false,
       "description": "无人驾驶的资源列表中文版",
@@ -1275,10 +1275,10 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2021-10-04T13:47:16Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "DeepTecher",
       "repo": "awesome-autonomous-vehicle",
-      "stars": 907,
+      "stars": 908,
       "topics": [
         "autonomous-vehicles",
         "awesome-list",
